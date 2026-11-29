@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T23:41:19+00:00",
+ "updatedAt": "2026-11-29T04:35:19+00:00",
  "mode": "day",
  "day": "2026-11-29",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -33,7 +33,7 @@
    "unit": "개당 230원 · 100g당 767원",
    "at": "2026-11-28T23:00:20+00:00",
    "url": "https://toss.shopping/_m/td1HceQd",
-   "sold": false,
+   "sold": true,
    "tag": "",
    "image": "thumbs/752.jpg"
   }
