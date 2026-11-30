@@ -1,9 +1,87 @@
 {
- "updatedAt": "2026-11-30T11:45:19+00:00",
+ "updatedAt": "2026-11-30T11:46:19+00:00",
  "mode": "day",
  "day": "2026-11-30",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [],
+ "deals": [
+  {
+   "grade": "g2",
+   "name": "인젝티어 리버스 에이징 PDRN 듀얼 캡슐 앰플 젤, 50ml, 1개",
+   "price": 5600,
+   "unit": "",
+   "at": "2026-11-30T10:01:25+00:00",
+   "url": "https://toss.shopping/_m/JWhMwzlz",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/10447.jpg"
+  },
+  {
+   "grade": "g2",
+   "name": "휴비딕 무릎보호대, HS-2, 모던 그레이, 2개",
+   "price": 12060,
+   "unit": "개당 6,030원",
+   "at": "2026-11-30T07:30:20+00:00",
+   "url": "https://toss.shopping/_m/jLb4n771",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/6533.jpg"
+  },
+  {
+   "grade": "g5",
+   "name": "코오롱제약 올인원 하루한알 멀티비타민, 60정, 2개",
+   "price": 8790,
+   "unit": "개당 4,395원",
+   "at": "2026-11-30T00:42:22+00:00",
+   "url": "https://toss.shopping/_m/z7e4obFo",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/3150.jpg"
+  },
+  {
+   "grade": "g5",
+   "name": "한미 프로틴 마스터, 190ml, 64팩",
+   "price": 35510,
+   "unit": "100ml당 292원",
+   "at": "2026-11-30T00:12:20+00:00",
+   "url": "https://toss.shopping/_m/rOtYBCaD",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/10451.jpg"
+  },
+  {
+   "grade": "g5",
+   "name": "전라도 명인 김장 포기김치, 일반, 5kg, 1개",
+   "price": 17305,
+   "unit": "100g당 346원",
+   "at": "2026-11-29T23:42:22+00:00",
+   "url": "https://toss.shopping/_m/xFAuxHnj",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/6117.jpg"
+  },
+  {
+   "grade": "g5",
+   "name": "프로메스 덴마크 특허 LGG 구강 유산균, 30정, 3개",
+   "price": 18560,
+   "unit": "개당 6,187원",
+   "at": "2026-11-29T23:23:22+00:00",
+   "url": "https://toss.shopping/_m/zUTAA6qb",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/10489.jpg"
+  },
+  {
+   "grade": "g2",
+   "name": "리르 픽싱 파우더 팩트, 12g, 2개",
+   "price": 8731,
+   "unit": "개당 4,366원",
+   "at": "2026-11-29T23:02:20+00:00",
+   "url": "https://toss.shopping/_m/nk4Glwga",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/10383.jpg"
+  }
+ ],
  "picks": [
   {
    "name": "기모 보온 니삭스, 색상 골고루, 6종, 1세트",
