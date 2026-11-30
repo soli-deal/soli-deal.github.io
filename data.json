@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T10:01:19+00:00",
+ "updatedAt": "2026-11-30T11:19:19+00:00",
  "mode": "day",
  "day": "2026-11-30",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -82,5 +82,14 @@
    "image": "thumbs/10383.jpg"
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "name": "기모 보온 니삭스, 색상 골고루, 6종, 1세트",
+   "fact": "최근 30일 3번 품절",
+   "url": "https://toss.shopping/_m/h9SLTMBy",
+   "image": "thumbs/2176.jpg",
+   "in_stock": false,
+   "checked_at": "2026-11-30T11:19:21+00:00"
+  }
+ ]
 }
