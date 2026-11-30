@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-11-30T00:12:19+00:00",
+ "updatedAt": "2026-11-30T00:43:19+00:00",
  "mode": "day",
  "day": "2026-11-30",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "코오롱제약 올인원 하루한알 멀티비타민, 60정, 2개",
+   "price": 8790,
+   "unit": "개당 4,395원",
+   "at": "2026-11-30T00:42:22+00:00",
+   "url": "https://toss.shopping/_m/z7e4obFo",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/3150.jpg"
+  },
   {
    "grade": "g5",
    "name": "한미 프로틴 마스터, 190ml, 64팩",
