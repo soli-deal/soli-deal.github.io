@@ -1,85 +1,19 @@
 {
- "updatedAt": "2026-12-01T15:00:19+00:00",
- "mode": "night",
- "day": "2026-12-01",
+ "updatedAt": "2026-12-01T23:00:05+00:00",
+ "mode": "day",
+ "day": "2026-12-02",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
   {
-   "grade": "g2",
-   "name": "아이제나흐 에센 스테인레스 2단 찜솥, 28cm, 1세트",
-   "price": 10490,
-   "unit": "",
-   "at": "2026-12-01T10:56:20+00:00",
-   "url": "https://toss.shopping/_m/1aJdJ1bk",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/10550.jpg"
-  },
-  {
-   "grade": "g2",
-   "name": "몽카라 김치 스텐용기 컬렉션 믹싱볼 세트, 단일상품",
-   "price": 19890,
-   "unit": "",
-   "at": "2026-12-01T04:03:20+00:00",
-   "url": "https://toss.shopping/_m/3GhN9UAs",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/422.jpg"
-  },
-  {
    "grade": "g5",
-   "name": "비브랜드 질레트 호환용 퓨전 프로쉴드 5중 면도날, 32개 + 스윙 면도기, 1개",
-   "price": 16600,
-   "unit": "",
-   "at": "2026-12-01T00:42:20+00:00",
-   "url": "https://toss.shopping/_m/FscW2rz8",
+   "name": "대용량 삼겹살, 1kg, 4팩",
+   "price": 31995,
+   "unit": "100g당 800원",
+   "at": "2026-12-01T23:00:40+00:00",
+   "url": "https://toss.shopping/_m/FwLr1gg3",
    "sold": false,
    "tag": "",
-   "image": "thumbs/5533.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "아우페 실크 케라틴 모이스처 대용량 샴푸, 포레스트우디향, 1L, 2개",
-   "price": 8600,
-   "unit": "개당 4,300원 · 100ml당 430원",
-   "at": "2026-12-01T00:12:23+00:00",
-   "url": "https://toss.shopping/_m/t6sfaljo",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/6671.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "동구밭 올인원 식기세척기 세제 타블렛, 240g, 2개",
-   "price": 9900,
-   "unit": "개당 4,950원 · 100g당 2,062원",
-   "at": "2026-11-30T23:43:22+00:00",
-   "url": "https://toss.shopping/_m/BhWba4yy",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/3537.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "쁘띠루쥬 70평량 프리미엄 엠보싱 초순수 아기 물티슈 캡형 72매, 10팩, 1박스",
-   "price": 7900,
-   "unit": "",
-   "at": "2026-11-30T23:22:23+00:00",
-   "url": "https://toss.shopping/_m/RwyHBDfm",
-   "sold": true,
-   "tag": "",
-   "image": "thumbs/1929.jpg"
-  },
-  {
-   "grade": "g2",
-   "name": "프로프룻 햇 부사사과, 최대15brix, 5kg, 1박스",
-   "price": 12900,
-   "unit": "100g당 258원",
-   "at": "2026-11-30T23:02:20+00:00",
-   "url": "https://toss.shopping/_m/X3nwFbw",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/10446.jpg"
+   "image": "thumbs/3144.jpg"
   }
  ],
  "picks": []
