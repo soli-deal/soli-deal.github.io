@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-01T23:00:05+00:00",
+ "updatedAt": "2026-12-01T23:21:05+00:00",
  "mode": "day",
  "day": "2026-12-02",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "행운샴푸 블랙, 500ml, 1개",
+   "price": 12300,
+   "unit": "100ml당 2,460원",
+   "at": "2026-12-01T23:21:08+00:00",
+   "url": "https://toss.shopping/_m/VamYM4cy",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/10658.jpg"
+  },
   {
    "grade": "g5",
    "name": "대용량 삼겹살, 1kg, 4팩",
