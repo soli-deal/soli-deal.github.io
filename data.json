@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-01T23:21:05+00:00",
+ "updatedAt": "2026-12-01T23:41:05+00:00",
  "mode": "day",
  "day": "2026-12-02",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "클라 듀얼 울트라 클린 캡슐세제, 클린코튼, 8g, 100개입, 3개",
+   "price": 13230,
+   "unit": "개당 4,410원",
+   "at": "2026-12-01T23:41:08+00:00",
+   "url": "https://toss.shopping/_m/JaXJQPfu",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/5960.jpg"
+  },
   {
    "grade": "g5",
    "name": "행운샴푸 블랙, 500ml, 1개",
