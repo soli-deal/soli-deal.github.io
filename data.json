@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-02T23:20:05+00:00",
+ "updatedAt": "2026-12-02T23:41:05+00:00",
  "mode": "day",
  "day": "2026-12-03",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "오가닉가든 초유 산양유 프로틴 골드, 100포",
+   "price": 15470,
+   "unit": "",
+   "at": "2026-12-02T23:41:05+00:00",
+   "url": "https://toss.shopping/_m/9CoAwlra",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/10745.jpg"
+  },
   {
    "grade": "g5",
    "name": "동구밭 샴푸 앤 트리트먼트바 세트, 로즈마리향 100g 2개 + 네롤리향 100g 2개, 4개",
