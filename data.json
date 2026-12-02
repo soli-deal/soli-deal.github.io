@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-02T23:00:05+00:00",
+ "updatedAt": "2026-12-02T23:20:05+00:00",
  "mode": "day",
  "day": "2026-12-03",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "동구밭 샴푸 앤 트리트먼트바 세트, 로즈마리향 100g 2개 + 네롤리향 100g 2개, 4개",
+   "price": 11900,
+   "unit": "개당 2,975원 · 100g당 2,975원",
+   "at": "2026-12-02T23:20:09+00:00",
+   "url": "https://toss.shopping/_m/70JA6dzC",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/3417.jpg"
+  },
   {
    "grade": "g5",
    "name": "메디핏 잇몸치약, 120g, 4개",
