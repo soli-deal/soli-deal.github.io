@@ -1,85 +1,19 @@
 {
- "updatedAt": "2026-12-02T15:00:05+00:00",
- "mode": "night",
- "day": "2026-12-02",
+ "updatedAt": "2026-12-02T23:00:05+00:00",
+ "mode": "day",
+ "day": "2026-12-03",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
   {
-   "grade": "g2",
-   "name": "레이데이 히알루로닉 쫀쫀 나이트크림, 100ml, 1개",
-   "price": 5300,
-   "unit": "100ml당 5,300원",
-   "at": "2026-12-02T10:58:05+00:00",
-   "url": "https://toss.shopping/_m/72jNTSe4",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/10650.jpg"
-  },
-  {
-   "grade": "g2",
-   "name": "수뜰리에 섬유유연제 소프트 비누향, 2.5L, 4개",
-   "price": 8900,
-   "unit": "개당 2,225원 · 100ml당 89원",
-   "at": "2026-12-02T10:03:05+00:00",
-   "url": "https://toss.shopping/_m/XWRDFGDn",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/165.jpg"
-  },
-  {
-   "grade": "g0",
-   "name": "수뜰리에 쉰내제거 딥클린 세탁세제, 코튼캔디, 2.5L, 4개",
-   "price": 8900,
-   "unit": "개당 2,225원 · 100ml당 89원",
-   "at": "2026-12-02T07:33:05+00:00",
-   "url": "https://toss.shopping/_m/53VBQxWb",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/123.jpg"
-  },
-  {
    "grade": "g5",
-   "name": "덴프스 덴마크 유산균이야기 50일분, 50캡슐, 1개",
-   "price": 19600,
-   "unit": "",
-   "at": "2026-12-02T00:11:05+00:00",
-   "url": "https://toss.shopping/_m/nNhBM9Gw",
+   "name": "메디핏 잇몸치약, 120g, 4개",
+   "price": 13650,
+   "unit": "개당 3,412원 · 100g당 2,844원",
+   "at": "2026-12-02T23:00:44+00:00",
+   "url": "https://toss.shopping/_m/1vxCzoXg",
    "sold": false,
    "tag": "",
-   "image": "thumbs/10663.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "클라 듀얼 울트라 클린 캡슐세제, 클린코튼, 8g, 100개입, 3개",
-   "price": 13230,
-   "unit": "개당 4,410원",
-   "at": "2026-12-01T23:41:08+00:00",
-   "url": "https://toss.shopping/_m/JaXJQPfu",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/5960.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "행운샴푸 블랙, 500ml, 1개",
-   "price": 12300,
-   "unit": "100ml당 2,460원",
-   "at": "2026-12-01T23:21:08+00:00",
-   "url": "https://toss.shopping/_m/VamYM4cy",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/10658.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "대용량 삼겹살, 1kg, 4팩",
-   "price": 31995,
-   "unit": "100g당 800원",
-   "at": "2026-12-01T23:00:40+00:00",
-   "url": "https://toss.shopping/_m/FwLr1gg3",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/3144.jpg"
+   "image": "thumbs/1509.jpg"
   }
  ],
  "picks": []
