@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-03T23:00:05+00:00",
+ "updatedAt": "2026-12-03T23:21:05+00:00",
  "mode": "day",
  "day": "2026-12-04",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "수뜰리에 클린 퍼퓸 포밍 핸드 워시, 블랑쉬향, 510ml, 2개",
+   "price": 5990,
+   "unit": "개당 2,995원 · 100ml당 587원",
+   "at": "2026-12-03T23:21:07+00:00",
+   "url": "https://toss.shopping/_m/17VmW1Qj",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/2149.jpg"
+  },
   {
    "grade": "g5",
    "name": "배스킨라빈스 이상한나라의 솜사탕 우유 190ml, 24개",
