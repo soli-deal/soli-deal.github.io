@@ -1,63 +1,19 @@
 {
- "updatedAt": "2026-12-03T15:00:05+00:00",
- "mode": "night",
- "day": "2026-12-03",
+ "updatedAt": "2026-12-03T23:00:05+00:00",
+ "mode": "day",
+ "day": "2026-12-04",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
   {
-   "grade": "g2",
-   "name": "설수련 약국용 우레아 발각질 풋세럼, 100g, 사은품 증정, 3개",
-   "price": 6240,
-   "unit": "개당 2,080원 · 100g당 2,080원",
-   "at": "2026-12-03T07:30:07+00:00",
-   "url": "https://toss.shopping/_m/vQCe3uzB",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/6661.jpg"
-  },
-  {
    "grade": "g5",
-   "name": "맥스 앤 맥스 전자레인지 라면 용기, 아이보리 1L 2개 + 민트 1L 2개, 4개",
-   "price": 6600,
-   "unit": "개당 1,650원 · 100ml당 165원",
-   "at": "2026-12-03T00:11:05+00:00",
-   "url": "https://toss.shopping/_m/hRGvM5Z6",
+   "name": "배스킨라빈스 이상한나라의 솜사탕 우유 190ml, 24개",
+   "price": 9500,
+   "unit": "개당 396원 · 100ml당 208원",
+   "at": "2026-12-03T23:00:50+00:00",
+   "url": "https://toss.shopping/_m/7wECk41v",
    "sold": false,
    "tag": "",
-   "image": "thumbs/3659.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "오가닉가든 초유 산양유 프로틴 골드, 100포",
-   "price": 15470,
-   "unit": "",
-   "at": "2026-12-02T23:41:05+00:00",
-   "url": "https://toss.shopping/_m/9CoAwlra",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/10745.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "동구밭 샴푸 앤 트리트먼트바 세트, 로즈마리향 100g 2개 + 네롤리향 100g 2개, 4개",
-   "price": 11900,
-   "unit": "개당 2,975원 · 100g당 2,975원",
-   "at": "2026-12-02T23:20:09+00:00",
-   "url": "https://toss.shopping/_m/70JA6dzC",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/3417.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "메디핏 잇몸치약, 120g, 4개",
-   "price": 13650,
-   "unit": "개당 3,412원 · 100g당 2,844원",
-   "at": "2026-12-02T23:00:44+00:00",
-   "url": "https://toss.shopping/_m/1vxCzoXg",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/1509.jpg"
+   "image": "thumbs/7918.jpg"
   }
  ],
  "picks": []
