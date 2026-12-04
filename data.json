@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-04T23:00:05+00:00",
+ "updatedAt": "2026-12-04T23:21:05+00:00",
  "mode": "day",
  "day": "2026-12-05",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "고기중독 한입삼겹살, 500g, 4개",
+   "price": 15900,
+   "unit": "개당 3,975원 · 100g당 795원",
+   "at": "2026-12-04T23:21:05+00:00",
+   "url": "https://toss.shopping/_m/V0NwIZFz",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/1123.jpg"
+  },
   {
    "grade": "g5",
    "name": "전통압착 통참기름, 350ml, 2개",
