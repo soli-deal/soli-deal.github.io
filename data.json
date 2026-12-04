@@ -1,74 +1,19 @@
 {
- "updatedAt": "2026-12-04T15:00:05+00:00",
- "mode": "night",
- "day": "2026-12-04",
+ "updatedAt": "2026-12-04T23:00:05+00:00",
+ "mode": "day",
+ "day": "2026-12-05",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
   {
-   "grade": "g2",
-   "name": "노르디쿡 IH 무쇠팬 28cm, 1개 + 뒤집개, 1개, 1세트",
-   "price": 11580,
-   "unit": "",
-   "at": "2026-12-04T10:56:09+00:00",
-   "url": "https://toss.shopping/_m/Rl3J8jgf",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/109.jpg"
-  },
-  {
-   "grade": "g2",
-   "name": "사운독스 노이즈 캔슬링 무선 이어폰, Y-07, 화이트, 1개",
-   "price": 16900,
-   "unit": "",
-   "at": "2026-12-04T07:31:05+00:00",
-   "url": "https://toss.shopping/_m/voP5cjM",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/194.jpg"
-  },
-  {
    "grade": "g5",
-   "name": "센토 프라임 고불소 구취케어 치약 120g 4개 + 잇몸케어 치약 120g 4개, 1세트",
-   "price": 15780,
-   "unit": "100g당 13,150원",
-   "at": "2026-12-04T00:11:05+00:00",
-   "url": "https://toss.shopping/_m/BtJl8XPp",
+   "name": "전통압착 통참기름, 350ml, 2개",
+   "price": 9900,
+   "unit": "개당 4,950원 · 100ml당 1,414원",
+   "at": "2026-12-04T23:00:51+00:00",
+   "url": "https://toss.shopping/_m/BXAhhWSD",
    "sold": false,
    "tag": "",
-   "image": "thumbs/3162.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "살림백서 오브제 퍼퓸 바디워시, 피치플라워, 1000ml, 2개",
-   "price": 8600,
-   "unit": "개당 4,300원 · 100ml당 430원",
-   "at": "2026-12-03T23:41:05+00:00",
-   "url": "https://toss.shopping/_m/V8Da20ZB",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/10853.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "수뜰리에 클린 퍼퓸 포밍 핸드 워시, 블랑쉬향, 510ml, 2개",
-   "price": 5990,
-   "unit": "개당 2,995원 · 100ml당 587원",
-   "at": "2026-12-03T23:21:07+00:00",
-   "url": "https://toss.shopping/_m/17VmW1Qj",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/2149.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "배스킨라빈스 이상한나라의 솜사탕 우유 190ml, 24개",
-   "price": 9500,
-   "unit": "개당 396원 · 100ml당 208원",
-   "at": "2026-12-03T23:00:50+00:00",
-   "url": "https://toss.shopping/_m/7wECk41v",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/7918.jpg"
+   "image": "thumbs/2227.jpg"
   }
  ],
  "picks": []
