@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-05T23:21:05+00:00",
+ "updatedAt": "2026-12-05T23:41:05+00:00",
  "mode": "day",
  "day": "2026-12-06",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "고궁 통참깨 참기름, 350ml, 4개",
+   "price": 19130,
+   "unit": "개당 4,782원 · 100ml당 1,366원",
+   "at": "2026-12-05T23:41:05+00:00",
+   "url": "https://toss.shopping/_m/1OaK3DKe",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/1030.jpg"
+  },
   {
    "grade": "g5",
    "name": "덴티클린스 컬러풀 이중미세모 칫솔, 10개입, 3세트",
