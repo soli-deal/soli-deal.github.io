@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-05T01:58:05+00:00",
+ "updatedAt": "2026-12-05T07:30:05+00:00",
  "mode": "day",
  "day": "2026-12-05",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g0",
+   "name": "행운샴푸 오리지널, 500ml, 1개",
+   "price": 9800,
+   "unit": "100ml당 1,960원",
+   "at": "2026-12-05T07:30:06+00:00",
+   "url": "https://toss.shopping/_m/pRuPdZNe",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/7933.jpg"
+  },
   {
    "grade": "g5",
    "name": "피죤 무균무때 뿌리는 락스세제 욕실청소용, 500ml, 4개",
