@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T00:11:05+00:00",
+ "updatedAt": "2026-12-05T01:58:05+00:00",
  "mode": "day",
  "day": "2026-12-05",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -11,7 +11,7 @@
    "unit": "개당 1,975원 · 100ml당 395원",
    "at": "2026-12-05T00:11:05+00:00",
    "url": "https://toss.shopping/_m/LS4Hp6iv",
-   "sold": false,
+   "sold": true,
    "tag": "",
    "image": "thumbs/1565.jpg"
   },
