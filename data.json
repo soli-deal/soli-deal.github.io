@@ -1,74 +1,19 @@
 {
- "updatedAt": "2026-12-05T15:00:05+00:00",
- "mode": "night",
- "day": "2026-12-05",
+ "updatedAt": "2026-12-05T23:00:05+00:00",
+ "mode": "day",
+ "day": "2026-12-06",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
   {
-   "grade": "g2",
-   "name": "스테인리스 마늘다지기, 1개",
-   "price": 3888,
-   "unit": "",
-   "at": "2026-12-05T10:56:05+00:00",
-   "url": "https://toss.shopping/_m/350sxWOD",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/4736.jpg"
-  },
-  {
-   "grade": "g0",
-   "name": "행운샴푸 오리지널, 500ml, 1개",
-   "price": 9800,
-   "unit": "100ml당 1,960원",
-   "at": "2026-12-05T07:30:06+00:00",
-   "url": "https://toss.shopping/_m/pRuPdZNe",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/7933.jpg"
-  },
-  {
    "grade": "g5",
-   "name": "피죤 무균무때 뿌리는 락스세제 욕실청소용, 500ml, 4개",
-   "price": 7900,
-   "unit": "개당 1,975원 · 100ml당 395원",
-   "at": "2026-12-05T00:11:05+00:00",
-   "url": "https://toss.shopping/_m/LS4Hp6iv",
-   "sold": true,
-   "tag": "",
-   "image": "thumbs/1565.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "위니즈 퓨전 프로쉴드 5중날 질레트 호환용 면도기날 세트, 면도기 1개 + 면도날 12개입",
-   "price": 9290,
-   "unit": "",
-   "at": "2026-12-04T23:41:08+00:00",
-   "url": "https://toss.shopping/_m/7SxBbGM",
+   "name": "유별난 이북식 왕만두, 1kg, 3봉",
+   "price": 20670,
+   "unit": "봉당 6,890원 · 100g당 689원",
+   "at": "2026-12-05T23:00:43+00:00",
+   "url": "https://toss.shopping/_m/TxtiSWRv",
    "sold": false,
    "tag": "",
-   "image": "thumbs/2310.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "고기중독 한입삼겹살, 500g, 4개",
-   "price": 15900,
-   "unit": "개당 3,975원 · 100g당 795원",
-   "at": "2026-12-04T23:21:05+00:00",
-   "url": "https://toss.shopping/_m/V0NwIZFz",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/1123.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "전통압착 통참기름, 350ml, 2개",
-   "price": 9900,
-   "unit": "개당 4,950원 · 100ml당 1,414원",
-   "at": "2026-12-04T23:00:51+00:00",
-   "url": "https://toss.shopping/_m/BXAhhWSD",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/2227.jpg"
+   "image": "thumbs/2949.jpg"
   }
  ],
  "picks": []
