@@ -1,96 +1,19 @@
 {
- "updatedAt": "2026-12-06T15:00:05+00:00",
- "mode": "night",
- "day": "2026-12-06",
+ "updatedAt": "2026-12-06T23:00:05+00:00",
+ "mode": "day",
+ "day": "2026-12-07",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
   {
-   "grade": "g2",
-   "name": "레이데이 비타민C 에너지 앰플, 13ml, 5개",
-   "price": 7050,
-   "unit": "개당 1,410원",
-   "at": "2026-12-06T07:33:08+00:00",
-   "url": "https://toss.shopping/_m/fnY2z9T",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/231.jpg"
-  },
-  {
    "grade": "g5",
-   "name": "윔지스 버라이어티팩+밸류백세트 천연덴탈껌, 강아지, XS, 밸류백 본품 증정, 1050g, 1개",
-   "price": 23900,
-   "unit": "100g당 2,276원",
-   "at": "2026-12-06T06:50:10+00:00",
-   "url": "https://toss.shopping/_m/LXc7iFe9",
+   "name": "파파네정육점 통삼겹살, 수육용, 1kg, 2개",
+   "price": 14900,
+   "unit": "개당 7,450원 · 100g당 745원",
+   "at": "2026-12-06T23:00:49+00:00",
+   "url": "https://toss.shopping/_m/FrLGPqsz",
    "sold": false,
    "tag": "",
-   "image": "thumbs/7237.jpg"
-  },
-  {
-   "grade": "g0",
-   "name": "수뜰리에 고농축 주방세제, 레몬버베너향, 2.5L, 4개",
-   "price": 10900,
-   "unit": "개당 2,725원 · 100ml당 109원",
-   "at": "2026-12-06T04:02:05+00:00",
-   "url": "https://toss.shopping/_m/BvJy0tKo",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/99.jpg"
-  },
-  {
-   "grade": "g2",
-   "name": "행남자기 라인듀오 2인 홈세트, 14피스, 화이트, 1세트",
-   "price": 16990,
-   "unit": "",
-   "at": "2026-12-06T03:02:07+00:00",
-   "url": "https://toss.shopping/_m/boct0xlt",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/11000.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "HWC 이너솔루션 질 유래 유산균, 2g, 30포, 4박스",
-   "price": 19400,
-   "unit": "",
-   "at": "2026-12-06T00:11:05+00:00",
-   "url": "https://toss.shopping/_m/5Wv0TLed",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/3047.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "고궁 통참깨 참기름, 350ml, 4개",
-   "price": 19130,
-   "unit": "개당 4,782원 · 100ml당 1,366원",
-   "at": "2026-12-05T23:41:05+00:00",
-   "url": "https://toss.shopping/_m/1OaK3DKe",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/1030.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "덴티클린스 컬러풀 이중미세모 칫솔, 10개입, 3세트",
-   "price": 4900,
-   "unit": "",
-   "at": "2026-12-05T23:21:08+00:00",
-   "url": "https://toss.shopping/_m/vBuZk9Yu",
-   "sold": true,
-   "tag": "",
-   "image": "thumbs/1503.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "유별난 이북식 왕만두, 1kg, 3봉",
-   "price": 20670,
-   "unit": "봉당 6,890원 · 100g당 689원",
-   "at": "2026-12-05T23:00:43+00:00",
-   "url": "https://toss.shopping/_m/TxtiSWRv",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/2949.jpg"
+   "image": "thumbs/6628.jpg"
   }
  ],
  "picks": []
