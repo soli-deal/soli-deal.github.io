@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-06T23:20:05+00:00",
+ "updatedAt": "2026-12-06T23:41:05+00:00",
  "mode": "day",
  "day": "2026-12-07",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "한입 삼겹살, 500g, 3개",
+   "price": 14330,
+   "unit": "개당 4,777원 · 100g당 955원",
+   "at": "2026-12-06T23:41:08+00:00",
+   "url": "https://toss.shopping/_m/pBvTid6n",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/643.jpg"
+  },
   {
    "grade": "g5",
    "name": "꼬막 칼슘 마그네슘 비타민D&K 아연 칼마디, 2개월분, 120정, 1박스",
