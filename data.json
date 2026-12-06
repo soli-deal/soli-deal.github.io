@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T00:11:05+00:00",
+ "updatedAt": "2026-12-06T00:25:05+00:00",
  "mode": "day",
  "day": "2026-12-06",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -33,7 +33,7 @@
    "unit": "",
    "at": "2026-12-05T23:21:08+00:00",
    "url": "https://toss.shopping/_m/vBuZk9Yu",
-   "sold": false,
+   "sold": true,
    "tag": "",
    "image": "thumbs/1503.jpg"
   },
