@@ -1,63 +1,19 @@
 {
- "updatedAt": "2026-12-07T15:00:05+00:00",
- "mode": "night",
- "day": "2026-12-07",
+ "updatedAt": "2026-12-07T23:00:05+00:00",
+ "mode": "day",
+ "day": "2026-12-08",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
   {
-   "grade": "g2",
-   "name": "영진약품 초임계 알티지오메가3 퓨어골드, 30.96g, 30캡슐, 3박스",
-   "price": 17200,
-   "unit": "",
-   "at": "2026-12-07T07:31:05+00:00",
-   "url": "https://toss.shopping/_m/XXRzDone",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/8063.jpg"
-  },
-  {
    "grade": "g5",
-   "name": "락스탠드 스틸그립 맥세이프 집게형 핸드폰 거치대, 1개",
-   "price": 11970,
-   "unit": "",
-   "at": "2026-12-07T00:11:05+00:00",
-   "url": "https://toss.shopping/_m/1ds5OZ7y",
+   "name": "연세두유 무가당 고칼슘 두유, 검은콩, 190ml, 48개",
+   "price": 17900,
+   "unit": "개당 373원 · 100ml당 196원",
+   "at": "2026-12-07T23:00:38+00:00",
+   "url": "https://toss.shopping/_m/9DUL7D1a",
    "sold": false,
    "tag": "",
-   "image": "thumbs/11115.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "한입 삼겹살, 500g, 3개",
-   "price": 14330,
-   "unit": "개당 4,777원 · 100g당 955원",
-   "at": "2026-12-06T23:41:08+00:00",
-   "url": "https://toss.shopping/_m/pBvTid6n",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/643.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "꼬막 칼슘 마그네슘 비타민D&K 아연 칼마디, 2개월분, 120정, 1박스",
-   "price": 7700,
-   "unit": "",
-   "at": "2026-12-06T23:20:09+00:00",
-   "url": "https://toss.shopping/_m/dHdCsTsc",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/8812.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "파파네정육점 통삼겹살, 수육용, 1kg, 2개",
-   "price": 14900,
-   "unit": "개당 7,450원 · 100g당 745원",
-   "at": "2026-12-06T23:00:49+00:00",
-   "url": "https://toss.shopping/_m/FrLGPqsz",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/6628.jpg"
+   "image": "thumbs/11160.jpg"
   }
  ],
  "picks": []
