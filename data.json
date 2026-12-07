@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-07T00:11:05+00:00",
+ "updatedAt": "2026-12-07T07:31:05+00:00",
  "mode": "day",
  "day": "2026-12-07",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "영진약품 초임계 알티지오메가3 퓨어골드, 30.96g, 30캡슐, 3박스",
+   "price": 17200,
+   "unit": "",
+   "at": "2026-12-07T07:31:05+00:00",
+   "url": "https://toss.shopping/_m/XXRzDone",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/8063.jpg"
+  },
   {
    "grade": "g5",
    "name": "락스탠드 스틸그립 맥세이프 집게형 핸드폰 거치대, 1개",
