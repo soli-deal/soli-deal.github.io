@@ -1,74 +1,19 @@
 {
- "updatedAt": "2026-12-08T15:00:05+00:00",
- "mode": "night",
- "day": "2026-12-08",
+ "updatedAt": "2026-12-08T23:00:05+00:00",
+ "mode": "day",
+ "day": "2026-12-09",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
   {
-   "grade": "g2",
-   "name": "수뜰리에 고농축 섬유유연제 코튼캔디, 2.5L, 4개",
+   "grade": "g5",
+   "name": "바덴하임 몽실이 슬라이딩 지퍼백, 소+중+대+특대, 1세트",
    "price": 8900,
-   "unit": "개당 2,225원 · 100ml당 89원",
-   "at": "2026-12-08T10:57:05+00:00",
-   "url": "https://toss.shopping/_m/phMDPGEu",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/107.jpg"
-  },
-  {
-   "grade": "g2",
-   "name": "신풍제약 케어아이 루테인 플러스 미니, 300mg, 30캡슐, 6박스",
-   "price": 13600,
    "unit": "",
-   "at": "2026-12-08T07:32:05+00:00",
-   "url": "https://toss.shopping/_m/F0IxiAPB",
+   "at": "2026-12-08T23:00:46+00:00",
+   "url": "https://toss.shopping/_m/joSswyQC",
    "sold": false,
    "tag": "",
-   "image": "thumbs/11167.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "G7 커피 퓨어블랙 라이트, 0.9g, 110개입, 1개",
-   "price": 7900,
-   "unit": "",
-   "at": "2026-12-08T00:11:08+00:00",
-   "url": "https://toss.shopping/_m/n2lP5lJe",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/1956.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "닥터방기원 맥주효모 샴푸, 1L, 2개 + 랩 탈모샴푸 8ml 샤쉐 3매 증정",
-   "price": 15420,
-   "unit": "",
-   "at": "2026-12-07T23:41:08+00:00",
-   "url": "https://toss.shopping/_m/TYGXvyC2",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/11171.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "유한메디카 리포좀 비타민C 엔 탑 항산화 면역 케어, 60정, 3개",
-   "price": 18840,
-   "unit": "개당 6,280원",
-   "at": "2026-12-07T23:21:08+00:00",
-   "url": "https://toss.shopping/_m/Lr2Ooyxv",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/6728.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "연세두유 무가당 고칼슘 두유, 검은콩, 190ml, 48개",
-   "price": 17900,
-   "unit": "개당 373원 · 100ml당 196원",
-   "at": "2026-12-07T23:00:38+00:00",
-   "url": "https://toss.shopping/_m/9DUL7D1a",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/11160.jpg"
+   "image": "thumbs/3924.jpg"
   }
  ],
  "picks": []
