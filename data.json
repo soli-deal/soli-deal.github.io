@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-08T00:11:05+00:00",
+ "updatedAt": "2026-12-08T07:32:05+00:00",
  "mode": "day",
  "day": "2026-12-08",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "신풍제약 케어아이 루테인 플러스 미니, 300mg, 30캡슐, 6박스",
+   "price": 13600,
+   "unit": "",
+   "at": "2026-12-08T07:32:05+00:00",
+   "url": "https://toss.shopping/_m/F0IxiAPB",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/11167.jpg"
+  },
   {
    "grade": "g5",
    "name": "G7 커피 퓨어블랙 라이트, 0.9g, 110개입, 1개",
