@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-07T23:41:05+00:00",
+ "updatedAt": "2026-12-08T00:11:05+00:00",
  "mode": "day",
  "day": "2026-12-08",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "G7 커피 퓨어블랙 라이트, 0.9g, 110개입, 1개",
+   "price": 7900,
+   "unit": "",
+   "at": "2026-12-08T00:11:08+00:00",
+   "url": "https://toss.shopping/_m/n2lP5lJe",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/1956.jpg"
+  },
   {
    "grade": "g5",
    "name": "닥터방기원 맥주효모 샴푸, 1L, 2개 + 랩 탈모샴푸 8ml 샤쉐 3매 증정",
