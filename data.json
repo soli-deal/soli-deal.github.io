@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T10:57:05+00:00",
+ "updatedAt": "2026-12-08T11:00:05+00:00",
  "mode": "day",
  "day": "2026-12-08",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -71,5 +71,14 @@
    "image": "thumbs/11160.jpg"
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "name": "올챌린지 천연펄프 화장지, 3겹, 30m, 30롤, 2팩",
+   "fact": "최근 30일 2번 품절",
+   "url": "https://toss.shopping/_m/b0qga5Ee",
+   "image": "thumbs/753.jpg",
+   "in_stock": false,
+   "checked_at": "2026-12-08T10:53:36+00:00"
+  }
+ ]
 }
