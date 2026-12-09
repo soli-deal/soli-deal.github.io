@@ -1,84 +1,8 @@
 {
- "updatedAt": "2026-12-09T22:30:58+00:00",
- "mode": "night",
- "day": "2026-12-09",
+ "updatedAt": "2026-12-09T23:00:58+00:00",
+ "mode": "day",
+ "day": "2026-12-10",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [
-  {
-   "grade": "g2",
-   "name": "리빙아트 프로벨라 실리콘 조리도구 6종세트, 그레이, 1세트",
-   "price": 11600,
-   "unit": "",
-   "at": "2026-12-09T10:01:08+00:00",
-   "url": "https://toss.shopping/_m/LKu2qc91",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/1862.jpg"
-  },
-  {
-   "grade": "g2",
-   "name": "HWC 잘자요 예쁜언니, 60정, 4박스",
-   "price": 18600,
-   "unit": "",
-   "at": "2026-12-09T07:31:05+00:00",
-   "url": "https://toss.shopping/_m/bTemOEe7",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/4096.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "정녹삼 6년근 홍삼진액 밸런스, 50ml, 30포, 1세트",
-   "price": 11600,
-   "unit": "",
-   "at": "2026-12-09T00:11:05+00:00",
-   "url": "https://toss.shopping/_m/HPMbeZCD",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/2484.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "지그비 고불소 구취케어 치약, 아쿠아민트향, 117g, 8개",
-   "price": 14910,
-   "unit": "개당 1,864원 · 100g당 1,593원",
-   "at": "2026-12-08T23:41:08+00:00",
-   "url": "https://toss.shopping/_m/ZZJxVuUj",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/1522.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "뉴트리디데이 NEW 플러스 멀티비타민 앤 미네랄, 60정, 3개",
-   "price": 9220,
-   "unit": "개당 3,073원",
-   "at": "2026-12-08T23:21:08+00:00",
-   "url": "https://toss.shopping/_m/BPrmxrmD",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/8201.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "바덴하임 몽실이 슬라이딩 지퍼백, 소+중+대+특대, 1세트",
-   "price": 8900,
-   "unit": "",
-   "at": "2026-12-08T23:00:46+00:00",
-   "url": "https://toss.shopping/_m/joSswyQC",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/3924.jpg"
-  }
- ],
- "picks": [
-  {
-   "name": "목우촌 주부9단 프랑크 소시지, 500g, 5개",
-   "fact": "최근 30일 2번 품절",
-   "url": "https://toss.shopping/_m/RT8tjtNr",
-   "image": "thumbs/11154.jpg",
-   "in_stock": false,
-   "checked_at": "2026-12-09T22:30:43+00:00"
-  }
- ]
+ "deals": [],
+ "picks": []
 }
