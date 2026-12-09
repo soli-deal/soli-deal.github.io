@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-09T23:22:58+00:00",
+ "updatedAt": "2026-12-09T23:42:58+00:00",
  "mode": "day",
  "day": "2026-12-10",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "비타민마을 엑스트라버진 올리브오일&대마종자유 식물성캡슐, 1,000mg, 30정, 5개",
+   "price": 16600,
+   "unit": "개당 3,320원",
+   "at": "2026-12-09T23:42:58+00:00",
+   "url": "https://toss.shopping/_m/v8NyEDXy",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/7737.jpg"
+  },
   {
    "grade": "g5",
    "name": "지그비 빅헤드 초미세모 칫솔, 12개입, 2세트",
