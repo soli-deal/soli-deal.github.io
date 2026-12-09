@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T15:00:05+00:00",
+ "updatedAt": "2026-12-09T15:01:05+00:00",
  "mode": "night",
  "day": "2026-12-09",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -73,20 +73,12 @@
  ],
  "picks": [
   {
-   "name": "베네틴 플랜트 프로틴 쉐이크 아이솔레이트 곡물맛, 2kg, 1개",
-   "fact": "최근 30일 2번 품절",
-   "url": "https://toss.shopping/_m/ZLkbYqfw",
-   "image": "thumbs/2916.jpg",
-   "in_stock": false,
-   "checked_at": "2026-12-09T14:57:46+00:00"
-  },
-  {
    "name": "목우촌 주부9단 프랑크 소시지, 500g, 5개",
    "fact": "최근 30일 2번 품절",
    "url": "https://toss.shopping/_m/RT8tjtNr",
    "image": "thumbs/11154.jpg",
    "in_stock": false,
-   "checked_at": "2026-12-09T14:57:46+00:00"
+   "checked_at": "2026-12-09T15:00:26+00:00"
   }
  ]
 }
