@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-10T23:00:58+00:00",
+ "updatedAt": "2026-12-10T23:01:58+00:00",
  "mode": "day",
  "day": "2026-12-11",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [],
+ "deals": [
+  {
+   "grade": "g5",
+   "name": "Clear 한장씩 쏙쏙 뽑히는 키친타올, 100매, 3겹, 12팩",
+   "price": 7000,
+   "unit": "",
+   "at": "2026-12-10T23:02:38+00:00",
+   "url": "https://toss.shopping/_m/5je5MVr9",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/2577.jpg"
+  }
+ ],
  "picks": []
 }
