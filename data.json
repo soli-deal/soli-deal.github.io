@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-09T23:42:58+00:00",
+ "updatedAt": "2026-12-10T00:12:58+00:00",
  "mode": "day",
  "day": "2026-12-10",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "퍼기 3중 밀폐 실리콘 지퍼백, 토프브라운, 500ml, 1개 + 850ml, 1개 + 1.5L, 1개, 1세트",
+   "price": 9600,
+   "unit": "100ml당 640원",
+   "at": "2026-12-10T00:12:58+00:00",
+   "url": "https://toss.shopping/_m/XOV1G8hf",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/8126.jpg"
+  },
   {
    "grade": "g5",
    "name": "비타민마을 엑스트라버진 올리브오일&대마종자유 식물성캡슐, 1,000mg, 30정, 5개",
