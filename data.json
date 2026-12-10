@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T10:56:58+00:00",
+ "updatedAt": "2026-12-10T11:00:58+00:00",
  "mode": "day",
  "day": "2026-12-10",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -82,5 +82,14 @@
    "image": "thumbs/392.jpg"
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "name": "목우촌 주부9단 프랑크 소시지, 500g, 5개",
+   "fact": "최근 30일 4번 품절",
+   "url": "https://toss.shopping/_m/RT8tjtNr",
+   "image": "thumbs/11154.jpg",
+   "in_stock": false,
+   "checked_at": "2026-12-10T10:56:28+00:00"
+  }
+ ]
 }
