@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-11T23:00:03+00:00",
+ "updatedAt": "2026-12-11T23:21:03+00:00",
  "mode": "day",
  "day": "2026-12-12",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "경남제약 로얄플러스 멀티비타민, 900mg, 60정, 2개",
+   "price": 7910,
+   "unit": "개당 3,955원",
+   "at": "2026-12-11T23:21:04+00:00",
+   "url": "https://toss.shopping/_m/LqUBZicB",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/891.jpg"
+  },
   {
    "grade": "g5",
    "name": "원김치 총각김치, 5kg, 1개",
