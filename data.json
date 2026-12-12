@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-12T07:30:03+00:00",
+ "updatedAt": "2026-12-12T10:03:03+00:00",
  "mode": "day",
  "day": "2026-12-12",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "교동 사골곰탕, 500g, 18개",
+   "price": 11900,
+   "unit": "개당 661원 · 100g당 132원",
+   "at": "2026-12-12T10:03:04+00:00",
+   "url": "https://toss.shopping/_m/JKQYfPVA",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/3919.jpg"
+  },
   {
    "grade": "g2",
    "name": "앙쥬 스네일 아이크림, 27g, 10개",
