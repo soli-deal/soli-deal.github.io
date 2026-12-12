@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-12T10:03:03+00:00",
+ "updatedAt": "2026-12-12T10:57:03+00:00",
  "mode": "day",
  "day": "2026-12-12",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "메디트리 파워업 마시는 알부민, 15g, 30포, 3박스",
+   "price": 16500,
+   "unit": "",
+   "at": "2026-12-12T10:57:03+00:00",
+   "url": "https://toss.shopping/_m/7pgKZ5y9",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/4514.jpg"
+  },
   {
    "grade": "g2",
    "name": "교동 사골곰탕, 500g, 18개",
