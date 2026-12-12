@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-12T23:22:03+00:00",
+ "updatedAt": "2026-12-12T23:41:03+00:00",
  "mode": "day",
  "day": "2026-12-13",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "한미 프로틴 마스터, 190ml, 32팩",
+   "price": 19910,
+   "unit": "100ml당 327원",
+   "at": "2026-12-12T23:41:04+00:00",
+   "url": "https://toss.shopping/_m/nsLw1Pea",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/11611.jpg"
+  },
   {
    "grade": "g5",
    "name": "블루나 본 물티슈, 캡형, 50gsm, 120매, 10팩",
