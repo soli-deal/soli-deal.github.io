@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-12T23:01:03+00:00",
+ "updatedAt": "2026-12-12T23:21:03+00:00",
  "mode": "day",
  "day": "2026-12-13",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "블루나 본 물티슈, 캡형, 50gsm, 120매, 10팩",
+   "price": 9270,
+   "unit": "",
+   "at": "2026-12-12T23:21:05+00:00",
+   "url": "https://toss.shopping/_m/56ornRXb",
+   "sold": false,
+   "tag": "",
+   "image": null
+  },
   {
    "grade": "g5",
    "name": "연세두유 뼈를 생각한 고칼슘 두유 칼마디, 190ml, 검은콩 24개 + 호두아몬드 24개, 1세트",
