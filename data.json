@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-12T04:45:03+00:00",
+ "updatedAt": "2026-12-12T07:30:03+00:00",
  "mode": "day",
  "day": "2026-12-12",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "앙쥬 스네일 아이크림, 27g, 10개",
+   "price": 8750,
+   "unit": "개당 875원 · 100g당 3,241원",
+   "at": "2026-12-12T07:30:03+00:00",
+   "url": "https://toss.shopping/_m/nxKVJ19p",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/11508.jpg"
+  },
   {
    "grade": "g5",
    "name": "배스킨라빈스 베리베리 스트로베리 우유 190ml, 24개",
