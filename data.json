@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-11T23:41:03+00:00",
+ "updatedAt": "2026-12-12T00:11:03+00:00",
  "mode": "day",
  "day": "2026-12-12",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "배스킨라빈스 베리베리 스트로베리 우유 190ml, 24개",
+   "price": 8900,
+   "unit": "개당 371원 · 100ml당 195원",
+   "at": "2026-12-12T00:11:03+00:00",
+   "url": "https://toss.shopping/_m/DqrjDxRl",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/1783.jpg"
+  },
   {
    "grade": "g5",
    "name": "크리스탈 생수, 무라벨, 500ml, 100개",
