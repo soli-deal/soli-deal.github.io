@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-13T23:00:03+00:00",
+ "updatedAt": "2026-12-13T23:01:03+00:00",
  "mode": "day",
  "day": "2026-12-14",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [],
+ "deals": [
+  {
+   "grade": "g5",
+   "name": "수입산 냉동 대패삼겹살, 2kg, 1개",
+   "price": 15800,
+   "unit": "100g당 790원",
+   "at": "2026-12-13T23:01:03+00:00",
+   "url": "https://toss.shopping/_m/7Ui6k4hn",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/5233.jpg"
+  }
+ ],
  "picks": []
 }
