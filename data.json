@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-13T00:11:03+00:00",
+ "updatedAt": "2026-12-13T07:30:03+00:00",
  "mode": "day",
  "day": "2026-12-13",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g0",
+   "name": "수뜰리에 고농축 주방세제, 레몬버베너향, 2.5L, 4개",
+   "price": 10900,
+   "unit": "개당 2,725원 · 100ml당 109원",
+   "at": "2026-12-13T07:30:04+00:00",
+   "url": "https://toss.shopping/_m/BvJy0tKo",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/99.jpg"
+  },
   {
    "grade": "g5",
    "name": "유한락스 욕실청소용, 900ml, 4개",
