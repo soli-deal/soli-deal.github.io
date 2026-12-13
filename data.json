@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-12T23:41:03+00:00",
+ "updatedAt": "2026-12-13T00:11:03+00:00",
  "mode": "day",
  "day": "2026-12-13",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "유한락스 욕실청소용, 900ml, 4개",
+   "price": 12100,
+   "unit": "개당 3,025원 · 100ml당 336원",
+   "at": "2026-12-13T00:11:03+00:00",
+   "url": "https://toss.shopping/_m/PCFDNbUi",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/11598.jpg"
+  },
   {
    "grade": "g5",
    "name": "한미 프로틴 마스터, 190ml, 32팩",
