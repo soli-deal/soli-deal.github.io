@@ -1,75 +1,8 @@
 {
- "updatedAt": "2026-12-14T15:00:03+00:00",
- "mode": "night",
- "day": "2026-12-14",
+ "updatedAt": "2026-12-14T23:00:03+00:00",
+ "mode": "day",
+ "day": "2026-12-15",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [
-  {
-   "grade": "g2",
-   "name": "베네베딩 보드레잠 베개솜, 화이트, 40x60cm, 2개",
-   "price": 7800,
-   "unit": "개당 3,900원",
-   "at": "2026-12-14T07:31:03+00:00",
-   "url": "https://toss.shopping/_m/ncYvzL2m",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/5790.jpg"
-  },
-  {
-   "grade": "g2",
-   "name": "앙쥬 마유코팅 핸드크림, 100ml, 10+1, 총 11개",
-   "price": 9200,
-   "unit": "개당 836원 · 100ml당 836원",
-   "at": "2026-12-14T03:02:05+00:00",
-   "url": "https://toss.shopping/_m/7r90dt2s",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/9655.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "최씨네 전라도 알타리 총각김치, 2kg, 1개",
-   "price": 9060,
-   "unit": "100g당 453원",
-   "at": "2026-12-14T00:11:04+00:00",
-   "url": "https://toss.shopping/_m/TbuRQRy1",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/11709.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "예지미인 데일리코튼 생리대, 대형, 20개입, 5팩",
-   "price": 15670,
-   "unit": "",
-   "at": "2026-12-13T23:41:04+00:00",
-   "url": "https://toss.shopping/_m/9pThG7og",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/2330.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "유한메디카 올데이 비타민C 엔 탑 3000 맥스, 90포, 2개",
-   "price": 15370,
-   "unit": "개당 7,685원",
-   "at": "2026-12-13T23:21:04+00:00",
-   "url": "https://toss.shopping/_m/7EVFJ21A",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/4127.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "수입산 냉동 대패삼겹살, 2kg, 1개",
-   "price": 15800,
-   "unit": "100g당 790원",
-   "at": "2026-12-13T23:01:03+00:00",
-   "url": "https://toss.shopping/_m/7Ui6k4hn",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/5233.jpg"
-  }
- ],
+ "deals": [],
  "picks": []
 }
