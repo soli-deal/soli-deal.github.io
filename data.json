@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-15T23:02:03+00:00",
+ "updatedAt": "2026-12-15T23:22:03+00:00",
  "mode": "day",
  "day": "2026-12-16",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "G7 커피 퓨어블랙 라이트, 0.9g, 110개입, 3개",
+   "price": 18490,
+   "unit": "개당 6,163원",
+   "at": "2026-12-15T23:21:05+00:00",
+   "url": "https://toss.shopping/_m/bDcISyud",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/1822.jpg"
+  },
   {
    "grade": "g5",
    "name": "맛꾼 구운란, 대란, 30구, 1개",
