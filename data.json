@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-15T14:58:03+00:00",
- "mode": "day",
+ "updatedAt": "2026-12-15T15:00:03+00:00",
+ "mode": "night",
  "day": "2026-12-15",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
@@ -67,7 +67,7 @@
    "url": "https://toss.shopping/_m/NWbNrkWv",
    "image": "thumbs/762.jpg",
    "in_stock": false,
-   "checked_at": "2026-12-15T14:57:44+00:00"
+   "checked_at": "2026-12-15T14:59:05+00:00"
   }
  ]
 }
