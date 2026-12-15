@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T07:32:03+00:00",
+ "updatedAt": "2026-12-15T11:00:03+00:00",
  "mode": "day",
  "day": "2026-12-15",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -60,5 +60,14 @@
    "image": "thumbs/196.jpg"
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "name": "알참참 구운계란 대란, 30구, 1개",
+   "fact": "최근 30일 2번 품절",
+   "url": "https://toss.shopping/_m/NWbNrkWv",
+   "image": "thumbs/762.jpg",
+   "in_stock": false,
+   "checked_at": "2026-12-15T10:57:34+00:00"
+  }
+ ]
 }
