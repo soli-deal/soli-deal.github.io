@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-16T23:00:03+00:00",
+ "updatedAt": "2026-12-16T23:03:03+00:00",
  "mode": "day",
  "day": "2026-12-17",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [],
+ "deals": [
+  {
+   "grade": "g0",
+   "name": "쫄깃바삭 한입 삼겹살, 구이용, 300g, 5개",
+   "price": 17950,
+   "unit": "개당 3,590원 · 100g당 1,197원",
+   "at": "2026-12-16T23:03:03+00:00",
+   "url": "https://toss.shopping/_m/FoHwWNFp",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/8507.jpg"
+  }
+ ],
  "picks": []
 }
