@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-16T23:03:03+00:00",
+ "updatedAt": "2026-12-16T23:23:03+00:00",
  "mode": "day",
  "day": "2026-12-17",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "6년근 장홍삼 에브리데이 스틱, 실속형, 10g, 110포, 1팩",
+   "price": 19500,
+   "unit": "",
+   "at": "2026-12-16T23:23:05+00:00",
+   "url": "https://toss.shopping/_m/XsofvEI7",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/9283.jpg"
+  },
   {
    "grade": "g0",
    "name": "쫄깃바삭 한입 삼겹살, 구이용, 300g, 5개",
