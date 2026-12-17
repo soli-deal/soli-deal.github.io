@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-17T23:02:03+00:00",
+ "updatedAt": "2026-12-17T23:21:03+00:00",
  "mode": "day",
  "day": "2026-12-18",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "헬로바이오 혈당엔 바나바 유산균, 250mg, 30캡슐, 3박스",
+   "price": 10000,
+   "unit": "",
+   "at": "2026-12-17T23:21:05+00:00",
+   "url": "https://toss.shopping/_m/dorCD3A6",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/4087.jpg"
+  },
   {
    "grade": "g5",
    "name": "센토 프라임 고불소 구취케어 치약 120g 4개 + 미백케어 치약 120g 4개, 1세트",
