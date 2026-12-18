@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-18T23:00:03+00:00",
+ "updatedAt": "2026-12-18T23:01:03+00:00",
  "mode": "day",
  "day": "2026-12-19",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [],
+ "deals": [
+  {
+   "grade": "g5",
+   "name": "베베앙 시그니처 물티슈 캡형, 100매, 10팩",
+   "price": 9900,
+   "unit": "",
+   "at": "2026-12-18T23:01:03+00:00",
+   "url": "https://toss.shopping/_m/r4cmqjov",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/485.jpg"
+  }
+ ],
  "picks": []
 }
