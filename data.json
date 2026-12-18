@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-18T00:11:03+00:00",
+ "updatedAt": "2026-12-18T04:03:03+00:00",
  "mode": "day",
  "day": "2026-12-18",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "일양약품 굿모닝 간건강 밀크씨슬, 800mg, 30정, 2박스",
+   "price": 8890,
+   "unit": "",
+   "at": "2026-12-18T04:03:04+00:00",
+   "url": "https://toss.shopping/_m/hhlGpQPd",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/9770.jpg"
+  },
   {
    "grade": "g5",
    "name": "일양약품 혈당건강 장건강 프로바이오틱스 유산균, 2g, 30포, 4박스",
