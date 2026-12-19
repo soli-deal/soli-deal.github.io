@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-19T00:11:03+00:00",
+ "updatedAt": "2026-12-19T03:02:03+00:00",
  "mode": "day",
  "day": "2026-12-19",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "설수련 진 한방 농축 영양크림, 60ml, 2개",
+   "price": 9450,
+   "unit": "개당 4,725원 · 100ml당 7,875원",
+   "at": "2026-12-19T03:02:03+00:00",
+   "url": "https://toss.shopping/_m/BSEr0AZt",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/9768.jpg"
+  },
   {
    "grade": "g5",
    "name": "고기중독 통삼겹살, 구이용, 보쌈용, 2kg, 1개",
