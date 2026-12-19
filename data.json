@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-19T03:02:03+00:00",
+ "updatedAt": "2026-12-19T07:31:03+00:00",
  "mode": "day",
  "day": "2026-12-19",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "프로프룻 세척 부사사과, 3kg, 1박스",
+   "price": 9400,
+   "unit": "100g당 313원",
+   "at": "2026-12-19T07:31:03+00:00",
+   "url": "https://toss.shopping/_m/zZbdnnWc",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/12144.jpg"
+  },
   {
    "grade": "g2",
    "name": "설수련 진 한방 농축 영양크림, 60ml, 2개",
