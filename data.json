@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-20T07:32:03+00:00",
+ "updatedAt": "2026-12-20T10:01:03+00:00",
  "mode": "day",
  "day": "2026-12-20",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "유한메디 카마그네슘 엔 탑 400 맥스 1200mg, 90정, 2개",
+   "price": 13430,
+   "unit": "개당 6,715원",
+   "at": "2026-12-20T10:01:04+00:00",
+   "url": "https://toss.shopping/_m/1az7hfBq",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/10159.jpg"
+  },
   {
    "grade": "g2",
    "name": "데일리룸 와이드 2in1 IH 멀티팟 찜솥, 34cm, 1개",
