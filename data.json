@@ -1,75 +1,8 @@
 {
- "updatedAt": "2026-12-20T15:00:03+00:00",
- "mode": "night",
- "day": "2026-12-20",
+ "updatedAt": "2026-12-20T23:00:03+00:00",
+ "mode": "day",
+ "day": "2026-12-21",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [
-  {
-   "grade": "g2",
-   "name": "유한메디 카마그네슘 엔 탑 400 맥스 1200mg, 90정, 2개",
-   "price": 13430,
-   "unit": "개당 6,715원",
-   "at": "2026-12-20T10:01:04+00:00",
-   "url": "https://toss.shopping/_m/1az7hfBq",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/10159.jpg"
-  },
-  {
-   "grade": "g2",
-   "name": "데일리룸 와이드 2in1 IH 멀티팟 찜솥, 34cm, 1개",
-   "price": 16900,
-   "unit": "",
-   "at": "2026-12-20T07:32:03+00:00",
-   "url": "https://toss.shopping/_m/7XSL6sB4",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/8592.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "앙쥬 비타민 캡슐 앰플, 2ml, 30개입, 1세트",
-   "price": 23650,
-   "unit": "",
-   "at": "2026-12-20T00:11:03+00:00",
-   "url": "https://toss.shopping/_m/z8IzLCuv",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/12245.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "먼프리 맥주효모 올인원 두피케어 탈모증상 완화 샴푸, 프렌치 라벤더향, 1059ml, 2개입, 1개",
-   "price": 14900,
-   "unit": "100ml당 1,407원",
-   "at": "2026-12-19T23:41:03+00:00",
-   "url": "https://toss.shopping/_m/50I8rQuq",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/12244.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "마이녹셀 맥주효모 로즈 PDRN 탈모증상완화 샴푸, 1L, 3개",
-   "price": 19900,
-   "unit": "개당 6,633원 · 100ml당 663원",
-   "at": "2026-12-19T23:21:04+00:00",
-   "url": "https://toss.shopping/_m/HAQcOMVd",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/9787.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "지그비 컴팩트 초미세모 칫솔, 22개입, 1세트",
-   "price": 10900,
-   "unit": "",
-   "at": "2026-12-19T23:01:03+00:00",
-   "url": "https://toss.shopping/_m/PoFlLXJy",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/6061.jpg"
-  }
- ],
+ "deals": [],
  "picks": []
 }
