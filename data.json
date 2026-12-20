@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-20T23:02:03+00:00",
+ "updatedAt": "2026-12-20T23:21:03+00:00",
  "mode": "day",
  "day": "2026-12-21",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "유한메디카 온가족 멀티비타민 미네랄 엔 탑 원데이 케어, 90정, 2개",
+   "price": 16050,
+   "unit": "개당 8,025원",
+   "at": "2026-12-20T23:21:04+00:00",
+   "url": "https://toss.shopping/_m/BSsQfC4h",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/2847.jpg"
+  },
   {
    "grade": "g5",
    "name": "베네틴 플랜트 프로틴 쉐이크 아이솔레이트 초코맛, 2kg, 1개",
