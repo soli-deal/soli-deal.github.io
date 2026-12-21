@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-21T23:21:03+00:00",
+ "updatedAt": "2026-12-21T23:41:03+00:00",
  "mode": "day",
  "day": "2026-12-22",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "유한메디카 당케어 엔 탑 혈당&유산균, 350mg, 30캡슐, 2개",
+   "price": 11550,
+   "unit": "개당 5,775원",
+   "at": "2026-12-21T23:41:04+00:00",
+   "url": "https://toss.shopping/_m/hgOeU5Bu",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/4992.jpg"
+  },
   {
    "grade": "g5",
    "name": "살림백서 오브제 퍼퓸 바디워시, 화이트머스크, 1L, 2개",
