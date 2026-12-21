@@ -1,75 +1,8 @@
 {
- "updatedAt": "2026-12-21T15:00:03+00:00",
- "mode": "night",
- "day": "2026-12-21",
+ "updatedAt": "2026-12-21T23:00:03+00:00",
+ "mode": "day",
+ "day": "2026-12-22",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [
-  {
-   "grade": "g0",
-   "name": "수뜰리에 고농축 주방세제, 레몬버베너향, 2.5L, 4개",
-   "price": 10900,
-   "unit": "개당 2,725원 · 100ml당 109원",
-   "at": "2026-12-21T10:55:03+00:00",
-   "url": "https://toss.shopping/_m/BvJy0tKo",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/99.jpg"
-  },
-  {
-   "grade": "g3",
-   "name": "푸드어홀릭 네이처 스킨 마스크팩, 보습세트, 60매",
-   "price": 10900,
-   "unit": "",
-   "at": "2026-12-21T07:30:04+00:00",
-   "url": "https://toss.shopping/_m/B4JsQDQA",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/113.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "동구밭 샴푸 앤 트리트먼트바 세트, 로즈마리향 100g 2개 + 네롤리향 100g 2개, 4개",
-   "price": 13900,
-   "unit": "개당 3,475원 · 100g당 3,475원",
-   "at": "2026-12-21T00:11:04+00:00",
-   "url": "https://toss.shopping/_m/70JA6dzC",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/3417.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "맛장군 열무김치, 2kg, 1팩",
-   "price": 7900,
-   "unit": "100g당 395원",
-   "at": "2026-12-20T23:41:04+00:00",
-   "url": "https://toss.shopping/_m/DtbXDRbm",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/1689.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "유한메디카 온가족 멀티비타민 미네랄 엔 탑 원데이 케어, 90정, 2개",
-   "price": 16050,
-   "unit": "개당 8,025원",
-   "at": "2026-12-20T23:21:04+00:00",
-   "url": "https://toss.shopping/_m/BSsQfC4h",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/2847.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "베네틴 플랜트 프로틴 쉐이크 아이솔레이트 초코맛, 2kg, 1개",
-   "price": 24800,
-   "unit": "100g당 1,240원",
-   "at": "2026-12-20T23:01:17+00:00",
-   "url": "https://toss.shopping/_m/PoEjJ3Bq",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/6173.jpg"
-  }
- ],
+ "deals": [],
  "picks": []
 }
