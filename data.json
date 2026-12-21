@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-21T23:00:03+00:00",
+ "updatedAt": "2026-12-21T23:02:03+00:00",
  "mode": "day",
  "day": "2026-12-22",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [],
+ "deals": [
+  {
+   "grade": "g5",
+   "name": "위니즈 퓨전 프로쉴드 5중날 질레트 호환용 면도기날 세트, 면도기 1개 + 면도날 12개입",
+   "price": 9700,
+   "unit": "",
+   "at": "2026-12-21T23:01:06+00:00",
+   "url": "https://toss.shopping/_m/7SxBbGM",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/2310.jpg"
+  }
+ ],
  "picks": []
 }
