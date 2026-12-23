@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-23T10:03:03+00:00",
+ "updatedAt": "2026-12-23T10:56:03+00:00",
  "mode": "day",
  "day": "2026-12-23",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g0",
+   "name": "후디스 소화 편한 우유 오리지널, 190ml, 24개",
+   "price": 11900,
+   "unit": "개당 496원 · 100ml당 261원",
+   "at": "2026-12-23T10:56:03+00:00",
+   "url": "https://toss.shopping/_m/xQMUbTkm",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/3399.jpg"
+  },
   {
    "grade": "g2",
    "name": "앙쥬 프로페셔널 블랙 스네일 파운데이션, 23호, 70ml, 1개",
