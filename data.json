@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-23T23:00:03+00:00",
+ "updatedAt": "2026-12-23T23:02:03+00:00",
  "mode": "day",
  "day": "2026-12-24",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [],
+ "deals": [
+  {
+   "grade": "g5",
+   "name": "고기중독 한입삼겹살, 500g, 4개",
+   "price": 18990,
+   "unit": "개당 4,748원 · 100g당 949원",
+   "at": "2026-12-23T23:01:09+00:00",
+   "url": "https://toss.shopping/_m/V0NwIZFz",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/1123.jpg"
+  }
+ ],
  "picks": []
 }
