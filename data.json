@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-23T23:41:03+00:00",
+ "updatedAt": "2026-12-24T00:11:03+00:00",
  "mode": "day",
  "day": "2026-12-24",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "고궁 통참깨 참기름, 350ml, 4개",
+   "price": 20730,
+   "unit": "개당 5,182원 · 100ml당 1,481원",
+   "at": "2026-12-24T00:11:03+00:00",
+   "url": "https://toss.shopping/_m/1OaK3DKe",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/1030.jpg"
+  },
   {
    "grade": "g5",
    "name": "동구밭 올인원 식기세척기 세제 타블렛, 240g, 2개",
