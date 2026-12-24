@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-24T03:02:03+00:00",
+ "updatedAt": "2026-12-24T07:31:03+00:00",
  "mode": "day",
  "day": "2026-12-24",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "유한메디카 바나바 엔 탑 혈당케어, 60정, 3개",
+   "price": 13510,
+   "unit": "개당 4,503원",
+   "at": "2026-12-24T07:31:03+00:00",
+   "url": "https://toss.shopping/_m/Xie87Igx",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/6213.jpg"
+  },
   {
    "grade": "g2",
    "name": "설수련 진 한방 농축 유액(로션), 130ml, 1개",
