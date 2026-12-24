@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-24T23:02:03+00:00",
+ "updatedAt": "2026-12-24T23:20:03+00:00",
  "mode": "day",
  "day": "2026-12-25",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "삼성제약 미국 특허 질유산균 이너와이밸런스, 400mg*30c, 2개",
+   "price": 16000,
+   "unit": "개당 8,000원",
+   "at": "2026-12-24T23:20:08+00:00",
+   "url": "https://toss.shopping/_m/Btzec2p6",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/7103.jpg"
+  },
   {
    "grade": "g5",
    "name": "전통압착 통참기름, 350ml, 2개",
