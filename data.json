@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-24T23:41:03+00:00",
+ "updatedAt": "2026-12-25T00:11:03+00:00",
  "mode": "day",
  "day": "2026-12-25",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "코오롱제약 다이어트 유산균 모로오렌지, 2000mg, 60포, 1개",
+   "price": 13800,
+   "unit": "",
+   "at": "2026-12-25T00:11:03+00:00",
+   "url": "https://toss.shopping/_m/Zs9wbu2x",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/12852.jpg"
+  },
   {
    "grade": "g5",
    "name": "살림백서 오브제 퍼퓸 샴푸, 화이트머스크, 1L, 2개",
