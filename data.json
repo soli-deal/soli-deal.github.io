@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T15:57:03+00:00",
+ "updatedAt": "2026-12-25T22:30:03+00:00",
  "mode": "night",
  "day": "2026-12-25",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -95,12 +95,20 @@
  ],
  "picks": [
   {
+   "name": "순수공감 프라임 물티슈, 캡형, 70gsm, 72매, 10팩",
+   "fact": "최근 30일 2번 품절",
+   "url": "https://toss.shopping/_m/znnmtzZ4",
+   "image": "thumbs/484.jpg",
+   "in_stock": false,
+   "checked_at": "2026-12-25T22:30:09+00:00"
+  },
+  {
    "name": "가쯔 실리콘 인덕션 보호 매트, 다크그레이, 2개",
    "fact": "최근 30일 2번 품절",
    "url": "https://toss.shopping/_m/ftO4LgOn",
    "image": "thumbs/10845.jpg",
    "in_stock": false,
-   "checked_at": "2026-12-25T15:56:24+00:00"
+   "checked_at": "2026-12-25T22:30:22+00:00"
   }
  ]
 }
