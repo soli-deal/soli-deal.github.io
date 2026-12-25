@@ -1,8 +1,20 @@
 {
- "updatedAt": "2026-12-25T23:00:03+00:00",
+ "updatedAt": "2026-12-25T23:02:03+00:00",
  "mode": "day",
  "day": "2026-12-26",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [],
+ "deals": [
+  {
+   "grade": "g2",
+   "name": "고릴라왁싱 셀프 왁싱젤 키트, 110ml, 2개입, 1개",
+   "price": 5900,
+   "unit": "100ml당 5,364원",
+   "at": "2026-12-25T23:02:03+00:00",
+   "url": "https://toss.shopping/_m/Lyou1Mke",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/12821.jpg"
+  }
+ ],
  "picks": []
 }
