@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T10:57:03+00:00",
+ "updatedAt": "2026-12-25T11:00:03+00:00",
  "mode": "day",
  "day": "2026-12-25",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -93,5 +93,14 @@
    "image": "thumbs/2227.jpg"
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "name": "가쯔 실리콘 인덕션 보호 매트, 다크그레이, 2개",
+   "fact": "최근 30일 2번 품절",
+   "url": "https://toss.shopping/_m/ftO4LgOn",
+   "image": "thumbs/10845.jpg",
+   "in_stock": false,
+   "checked_at": "2026-12-25T10:56:34+00:00"
+  }
+ ]
 }
