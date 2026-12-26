@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-26T00:12:03+00:00",
+ "updatedAt": "2026-12-26T00:42:03+00:00",
  "mode": "day",
  "day": "2026-12-26",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "큰나무 햇 이탈리아 엠머밀 파로 쌀, 1kg, 2개",
+   "price": 13900,
+   "unit": "개당 6,950원 · 100g당 695원",
+   "at": "2026-12-26T00:42:04+00:00",
+   "url": "https://toss.shopping/_m/XNP1kjWn",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/10331.jpg"
+  },
   {
    "grade": "g5",
    "name": "비타민 브라이트닝 앰플, 30ml, 4개",
