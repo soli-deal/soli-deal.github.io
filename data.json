@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-27T04:02:03+00:00",
+ "updatedAt": "2026-12-27T10:03:03+00:00",
  "mode": "day",
  "day": "2026-12-27",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "괄사 마사지 3종, 전신, 1개 + 문어, 1개 + 하트, 1개, 1세트",
+   "price": 5490,
+   "unit": "",
+   "at": "2026-12-27T10:03:03+00:00",
+   "url": "https://toss.shopping/_m/1LdB7hGa",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/149.jpg"
+  },
   {
    "grade": "g2",
    "name": "레이데이 히알루로닉 쫀쫀 나이트크림, 100ml, 1개",
