@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-27T03:02:03+00:00",
+ "updatedAt": "2026-12-27T04:02:03+00:00",
  "mode": "day",
  "day": "2026-12-27",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "레이데이 히알루로닉 쫀쫀 나이트크림, 100ml, 1개",
+   "price": 5600,
+   "unit": "100ml당 5,600원",
+   "at": "2026-12-27T04:02:04+00:00",
+   "url": "https://toss.shopping/_m/72jNTSe4",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/10650.jpg"
+  },
   {
    "grade": "g2",
    "name": "클라메딕 스킨온 뷰티디바이스, KOR-SKO2701W, 화이트, 1개",
