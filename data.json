@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T10:03:03+00:00",
+ "updatedAt": "2026-12-27T14:56:03+00:00",
  "mode": "day",
  "day": "2026-12-27",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -93,5 +93,14 @@
    "image": "thumbs/10446.jpg"
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "name": "순수공감 프라임 물티슈, 캡형, 70gsm, 72매, 10팩",
+   "fact": "최근 30일 3번 품절",
+   "url": "https://toss.shopping/_m/znnmtzZ4",
+   "image": "thumbs/484.jpg",
+   "in_stock": false,
+   "checked_at": "2026-12-27T14:55:06+00:00"
+  }
+ ]
 }
