@@ -1,74 +1,19 @@
 {
- "updatedAt": "2026-12-28T15:00:03+00:00",
- "mode": "night",
- "day": "2026-12-28",
+ "updatedAt": "2026-12-28T23:00:03+00:00",
+ "mode": "day",
+ "day": "2026-12-29",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
   {
-   "grade": "g0",
-   "name": "경남제약 혈당 바나바 유산균 락토, 500mg, 2개",
-   "price": 11900,
-   "unit": "개당 5,950원",
-   "at": "2026-12-28T07:30:04+00:00",
-   "url": "https://toss.shopping/_m/FVWnbI8u",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/7764.jpg"
-  },
-  {
-   "grade": "g2",
-   "name": "리르 글루타치온 리포좀 멜라토닌 패치, 10매, 4박스",
-   "price": 18900,
-   "unit": "",
-   "at": "2026-12-28T04:01:05+00:00",
-   "url": "https://toss.shopping/_m/xCr2bBpx",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/8464.jpg"
-  },
-  {
    "grade": "g5",
-   "name": "지그비 고불소 구취케어 치약, 아쿠아민트향, 117g, 4개",
-   "price": 8900,
-   "unit": "개당 2,225원 · 100g당 1,902원",
-   "at": "2026-12-28T00:11:04+00:00",
-   "url": "https://toss.shopping/_m/zFeiz2gi",
+   "name": "유한락스 욕실청소용, 900ml, 4개",
+   "price": 13900,
+   "unit": "개당 3,475원 · 100ml당 386원",
+   "at": "2026-12-28T23:00:45+00:00",
+   "url": "https://toss.shopping/_m/PCFDNbUi",
    "sold": false,
    "tag": "",
-   "image": "thumbs/937.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "이씨네김치 이씨네 전라도 포기김치, 5kg, 1개",
-   "price": 18890,
-   "unit": "100g당 378원",
-   "at": "2026-12-27T23:41:03+00:00",
-   "url": "https://toss.shopping/_m/XOavtPmt",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/736.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "예지미인 데일리코튼 생리대, 대형, 20개입, 6팩",
-   "price": 19890,
-   "unit": "",
-   "at": "2026-12-27T23:21:05+00:00",
-   "url": "https://toss.shopping/_m/DkSi8hbu",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/11147.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "배스킨라빈스 베리베리 스트로베리 우유 190ml, 24개",
-   "price": 10900,
-   "unit": "개당 454원 · 100ml당 239원",
-   "at": "2026-12-27T23:01:03+00:00",
-   "url": "https://toss.shopping/_m/DqrjDxRl",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/1783.jpg"
+   "image": "thumbs/11598.jpg"
   }
  ],
  "picks": []
