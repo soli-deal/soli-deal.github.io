@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-29T23:01:03+00:00",
+ "updatedAt": "2026-12-29T23:21:03+00:00",
  "mode": "day",
  "day": "2026-12-30",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "지그비 빅헤드 초미세모 칫솔, 12개입, 2세트",
+   "price": 15900,
+   "unit": "",
+   "at": "2026-12-29T23:21:04+00:00",
+   "url": "https://toss.shopping/_m/1zgWmFfl",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/3598.jpg"
+  },
   {
    "grade": "g5",
    "name": "연세우유 소화가 잘되는 우유 고칼슘, 180ml, 32팩",
