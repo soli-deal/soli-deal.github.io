@@ -1,64 +1,8 @@
 {
- "updatedAt": "2026-12-29T15:00:03+00:00",
- "mode": "night",
- "day": "2026-12-29",
+ "updatedAt": "2026-12-29T23:00:03+00:00",
+ "mode": "day",
+ "day": "2026-12-30",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [
-  {
-   "grade": "g0",
-   "name": "브릭홈 더퓨어 3겹 천연펄프 뽑아쓰는 키친타올, 100매, 10팩",
-   "price": 6640,
-   "unit": "",
-   "at": "2026-12-29T07:31:03+00:00",
-   "url": "https://toss.shopping/_m/fHbBAnwv",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/11479.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "먼프리 맥주효모 올인원 두피케어 탈모증상 완화 샴푸, 퍼플 오션향, 1059ml, 1개",
-   "price": 9900,
-   "unit": "100ml당 935원",
-   "at": "2026-12-29T00:11:04+00:00",
-   "url": "https://toss.shopping/_m/DJjNcKhq",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/13330.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "빅토나인 펩타이드 앤 비타민 리프팅 앰플, 50ml, 2개",
-   "price": 23621,
-   "unit": "개당 11,810원 · 100ml당 23,621원",
-   "at": "2026-12-28T23:41:04+00:00",
-   "url": "https://toss.shopping/_m/B7L9Zj0b",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/2710.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "김정문알로에 큐어 알로에 슬라이스 젤리 마스크팩, 10매입, 1+1 구성, 총 2개",
-   "price": 18900,
-   "unit": "개당 9,450원",
-   "at": "2026-12-28T23:21:04+00:00",
-   "url": "https://toss.shopping/_m/x42jjOuv",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/13341.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "유한락스 욕실청소용, 900ml, 4개",
-   "price": 13900,
-   "unit": "개당 3,475원 · 100ml당 386원",
-   "at": "2026-12-28T23:00:45+00:00",
-   "url": "https://toss.shopping/_m/PCFDNbUi",
-   "sold": true,
-   "tag": "",
-   "image": "thumbs/11598.jpg"
-  }
- ],
+ "deals": [],
  "picks": []
 }
