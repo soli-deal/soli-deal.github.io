@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-29T23:21:03+00:00",
+ "updatedAt": "2026-12-29T23:41:03+00:00",
  "mode": "day",
  "day": "2026-12-30",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "닥터트루 유기농 비타민D 1000IU, 60정, 1박스",
+   "price": 8900,
+   "unit": "",
+   "at": "2026-12-29T23:41:03+00:00",
+   "url": "https://toss.shopping/_m/5ro9zFef",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/10880.jpg"
+  },
   {
    "grade": "g5",
    "name": "지그비 빅헤드 초미세모 칫솔, 12개입, 2세트",
