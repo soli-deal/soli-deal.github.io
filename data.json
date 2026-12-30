@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-30T00:11:03+00:00",
+ "updatedAt": "2026-12-30T07:30:03+00:00",
  "mode": "day",
  "day": "2026-12-30",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g0",
+   "name": "제스타 칫솔, 부드러운 미세모, 12개입, 2개",
+   "price": 9900,
+   "unit": "개당 4,950원",
+   "at": "2026-12-30T07:30:04+00:00",
+   "url": "https://toss.shopping/_m/93yPDPuw",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/13436.jpg"
+  },
   {
    "grade": "g5",
    "name": "유한메디카 리포좀 비타민C 엔 탑 항산화 면역 케어, 60정, 6개",
