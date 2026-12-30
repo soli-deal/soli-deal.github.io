@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T15:00:03+00:00",
+ "updatedAt": "2026-12-30T22:30:03+00:00",
  "mode": "night",
  "day": "2026-12-30",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
@@ -60,5 +60,14 @@
    "image": "thumbs/11400.jpg"
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "name": "잘 닦일수밖에 없고 평생 쓸수밖에 없는 매직걸레, 10장",
+   "fact": "최근 30일 2번 품절",
+   "url": "https://toss.shopping/_m/LQh6VmX7",
+   "image": "thumbs/11088.jpg",
+   "in_stock": false,
+   "checked_at": "2026-12-30T22:30:17+00:00"
+  }
+ ]
 }
