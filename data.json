@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-30T23:01:03+00:00",
+ "updatedAt": "2026-12-30T23:21:03+00:00",
  "mode": "day",
  "day": "2026-12-31",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "파파네정육점 통삼겹살, 수육용, 1kg, 2개",
+   "price": 18310,
+   "unit": "개당 9,155원 · 100g당 915원",
+   "at": "2026-12-30T23:21:03+00:00",
+   "url": "https://toss.shopping/_m/FrLGPqsz",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/6628.jpg"
+  },
   {
    "grade": "g2",
    "name": "일양약품 눈건강 루테인 골드, 500mg, 30캡슐, 6박스",
