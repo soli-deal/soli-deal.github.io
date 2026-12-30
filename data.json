@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-30T23:21:03+00:00",
+ "updatedAt": "2026-12-30T23:41:03+00:00",
  "mode": "day",
  "day": "2026-12-31",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "미소 강아지 기능성 사료, 뼈/관절강화, 2kg, 1개",
+   "price": 9300,
+   "unit": "100g당 465원",
+   "at": "2026-12-30T23:41:04+00:00",
+   "url": "https://toss.shopping/_m/vTmFvt76",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/2298.jpg"
+  },
   {
    "grade": "g5",
    "name": "파파네정육점 통삼겹살, 수육용, 1kg, 2개",
