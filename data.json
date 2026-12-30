@@ -1,73 +1,8 @@
 {
- "updatedAt": "2026-12-30T22:30:03+00:00",
- "mode": "night",
- "day": "2026-12-30",
+ "updatedAt": "2026-12-30T23:00:03+00:00",
+ "mode": "day",
+ "day": "2026-12-31",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
- "deals": [
-  {
-   "grade": "g0",
-   "name": "제스타 칫솔, 부드러운 미세모, 12개입, 2개",
-   "price": 9900,
-   "unit": "개당 4,950원",
-   "at": "2026-12-30T07:30:04+00:00",
-   "url": "https://toss.shopping/_m/93yPDPuw",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/13436.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "유한메디카 리포좀 비타민C 엔 탑 항산화 면역 케어, 60정, 6개",
-   "price": 34200,
-   "unit": "개당 5,700원",
-   "at": "2026-12-30T00:11:03+00:00",
-   "url": "https://toss.shopping/_m/HKd233Qi",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/5246.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "닥터트루 유기농 비타민D 1000IU, 60정, 1박스",
-   "price": 8900,
-   "unit": "",
-   "at": "2026-12-29T23:41:03+00:00",
-   "url": "https://toss.shopping/_m/5ro9zFef",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/10880.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "지그비 빅헤드 초미세모 칫솔, 12개입, 2세트",
-   "price": 15900,
-   "unit": "",
-   "at": "2026-12-29T23:21:04+00:00",
-   "url": "https://toss.shopping/_m/1zgWmFfl",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/3598.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "연세우유 소화가 잘되는 우유 고칼슘, 180ml, 32팩",
-   "price": 19900,
-   "unit": "100ml당 345원",
-   "at": "2026-12-29T23:01:03+00:00",
-   "url": "https://toss.shopping/_m/lDOisRIr",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/11400.jpg"
-  }
- ],
- "picks": [
-  {
-   "name": "잘 닦일수밖에 없고 평생 쓸수밖에 없는 매직걸레, 10장",
-   "fact": "최근 30일 2번 품절",
-   "url": "https://toss.shopping/_m/LQh6VmX7",
-   "image": "thumbs/11088.jpg",
-   "in_stock": false,
-   "checked_at": "2026-12-30T22:30:17+00:00"
-  }
- ]
+ "deals": [],
+ "picks": []
 }
