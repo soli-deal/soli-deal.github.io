@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-29T23:41:03+00:00",
+ "updatedAt": "2026-12-30T00:11:03+00:00",
  "mode": "day",
  "day": "2026-12-30",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "유한메디카 리포좀 비타민C 엔 탑 항산화 면역 케어, 60정, 6개",
+   "price": 34200,
+   "unit": "개당 5,700원",
+   "at": "2026-12-30T00:11:03+00:00",
+   "url": "https://toss.shopping/_m/HKd233Qi",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/5246.jpg"
+  },
   {
    "grade": "g5",
    "name": "닥터트루 유기농 비타민D 1000IU, 60정, 1박스",
