@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-31T00:11:03+00:00",
+ "updatedAt": "2026-12-31T00:41:03+00:00",
  "mode": "day",
  "day": "2026-12-31",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "행운샴푸 오리지널, 500ml, 4개",
+   "price": 35900,
+   "unit": "개당 8,975원 · 100ml당 1,795원",
+   "at": "2026-12-31T00:41:03+00:00",
+   "url": "https://toss.shopping/_m/VgXG5pQw",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/10611.jpg"
+  },
   {
    "grade": "g5",
    "name": "비타민마을 엑스트라버진 올리브오일&대마종자유 식물성캡슐, 1,000mg, 30정, 5개",
