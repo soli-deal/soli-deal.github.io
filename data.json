@@ -1,9 +1,20 @@
 {
- "updatedAt": "2027-01-01T07:33:03+00:00",
+ "updatedAt": "2027-01-01T10:57:03+00:00",
  "mode": "day",
  "day": "2027-01-01",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "레이데이 마데퓨어 리페어 아이크림, 40ml, 3개",
+   "price": 8900,
+   "unit": "개당 2,967원 · 100ml당 7,417원",
+   "at": "2027-01-01T10:57:04+00:00",
+   "url": "https://toss.shopping/_m/31uJOok5",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/13596.jpg"
+  },
   {
    "grade": "g0",
    "name": "유한메디카 당케어 엔 탑 혈당&유산균, 350mg, 30캡슐, 12개",
