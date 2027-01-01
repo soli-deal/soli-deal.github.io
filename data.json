@@ -1,9 +1,20 @@
 {
- "updatedAt": "2027-01-01T23:00:03+00:00",
+ "updatedAt": "2027-01-01T23:20:03+00:00",
  "mode": "day",
  "day": "2027-01-02",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "경남제약 로얄플러스 멀티비타민, 900mg, 60정, 4개",
+   "price": 16900,
+   "unit": "개당 4,225원",
+   "at": "2027-01-01T23:20:07+00:00",
+   "url": "https://toss.shopping/_m/17JrBlIb",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/9721.jpg"
+  },
   {
    "grade": "g5",
    "name": "블로즈 엑소셀 마스크팩, 5매입, 2개",
