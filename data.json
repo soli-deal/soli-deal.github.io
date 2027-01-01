@@ -1,85 +1,19 @@
 {
- "updatedAt": "2027-01-01T15:00:03+00:00",
- "mode": "night",
- "day": "2027-01-01",
+ "updatedAt": "2027-01-01T23:00:03+00:00",
+ "mode": "day",
+ "day": "2027-01-02",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
   {
-   "grade": "g2",
-   "name": "레이데이 마데퓨어 리페어 아이크림, 40ml, 3개",
-   "price": 8900,
-   "unit": "개당 2,967원 · 100ml당 7,417원",
-   "at": "2027-01-01T10:57:04+00:00",
-   "url": "https://toss.shopping/_m/31uJOok5",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/13596.jpg"
-  },
-  {
-   "grade": "g0",
-   "name": "유한메디카 당케어 엔 탑 혈당&유산균, 350mg, 30캡슐, 12개",
-   "price": 55860,
-   "unit": "개당 4,655원",
-   "at": "2027-01-01T07:32:04+00:00",
-   "url": "https://toss.shopping/_m/pCIbW4Sn",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/5631.jpg"
-  },
-  {
-   "grade": "g2",
-   "name": "메디트리 파워업 마시는 알부민, 15g, 30포, 3박스",
-   "price": 12410,
-   "unit": "",
-   "at": "2027-01-01T04:01:03+00:00",
-   "url": "https://toss.shopping/_m/7pgKZ5y9",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/4514.jpg"
-  },
-  {
    "grade": "g5",
-   "name": "피죤 무때 제로 락스세제 욕실청소용, 500ml, 4개",
-   "price": 10900,
-   "unit": "개당 2,725원 · 100ml당 545원",
-   "at": "2027-01-01T00:11:03+00:00",
-   "url": "https://toss.shopping/_m/LLnyaxX2",
+   "name": "블로즈 엑소셀 마스크팩, 5매입, 2개",
+   "price": 9600,
+   "unit": "개당 4,800원",
+   "at": "2027-01-01T23:00:03+00:00",
+   "url": "https://toss.shopping/_m/HM7jdrl5",
    "sold": false,
    "tag": "",
-   "image": "thumbs/11241.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "ORB 쌀뜨물 효소 세안제, 70g, 1개",
-   "price": 8900,
-   "unit": "",
-   "at": "2026-12-31T23:41:04+00:00",
-   "url": "https://toss.shopping/_m/rrrfybD2",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/13588.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "정녹삼 6년근 홍삼진액 밸런스, 50ml, 30포, 1세트",
-   "price": 11900,
-   "unit": "",
-   "at": "2026-12-31T23:21:04+00:00",
-   "url": "https://toss.shopping/_m/HPMbeZCD",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/2484.jpg"
-  },
-  {
-   "grade": "g5",
-   "name": "덴티클린스 컬러풀 이중미세모 칫솔, 10개입, 3세트",
-   "price": 7900,
-   "unit": "",
-   "at": "2026-12-31T23:01:03+00:00",
-   "url": "https://toss.shopping/_m/vBuZk9Yu",
-   "sold": false,
-   "tag": "",
-   "image": "thumbs/1503.jpg"
+   "image": "thumbs/10336.jpg"
   }
  ],
  "picks": []
