@@ -1,9 +1,20 @@
 {
- "updatedAt": "2027-01-01T00:11:03+00:00",
+ "updatedAt": "2027-01-01T04:01:03+00:00",
  "mode": "day",
  "day": "2027-01-01",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "메디트리 파워업 마시는 알부민, 15g, 30포, 3박스",
+   "price": 12410,
+   "unit": "",
+   "at": "2027-01-01T04:01:03+00:00",
+   "url": "https://toss.shopping/_m/7pgKZ5y9",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/4514.jpg"
+  },
   {
    "grade": "g5",
    "name": "피죤 무때 제로 락스세제 욕실청소용, 500ml, 4개",
