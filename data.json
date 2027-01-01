@@ -1,9 +1,20 @@
 {
- "updatedAt": "2027-01-01T04:01:03+00:00",
+ "updatedAt": "2027-01-01T07:33:03+00:00",
  "mode": "day",
  "day": "2027-01-01",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g0",
+   "name": "유한메디카 당케어 엔 탑 혈당&유산균, 350mg, 30캡슐, 12개",
+   "price": 55860,
+   "unit": "개당 4,655원",
+   "at": "2027-01-01T07:32:04+00:00",
+   "url": "https://toss.shopping/_m/pCIbW4Sn",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/5631.jpg"
+  },
   {
    "grade": "g2",
    "name": "메디트리 파워업 마시는 알부민, 15g, 30포, 3박스",
