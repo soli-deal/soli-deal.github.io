@@ -1,9 +1,20 @@
 {
- "updatedAt": "2027-01-02T10:03:03+00:00",
+ "updatedAt": "2027-01-02T10:55:03+00:00",
  "mode": "day",
  "day": "2027-01-02",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g2",
+   "name": "펫세븐 강아지 관절 케어 소프트 져키, 관절+장건강, 90개, 1개",
+   "price": 5900,
+   "unit": "",
+   "at": "2027-01-02T10:55:03+00:00",
+   "url": "https://toss.shopping/_m/lqbKbWJx",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/8144.jpg"
+  },
   {
    "grade": "g0",
    "name": "수뜰리에 쉰내제거 딥클린 세탁세제, 코튼캔디, 2.5L, 4개",
