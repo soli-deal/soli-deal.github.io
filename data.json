@@ -1,9 +1,20 @@
 {
- "updatedAt": "2027-01-01T23:40:03+00:00",
+ "updatedAt": "2027-01-02T00:10:03+00:00",
  "mode": "day",
  "day": "2027-01-02",
  "openChatUrl": "https://open.kakao.com/o/gx3BFAPi",
  "deals": [
+  {
+   "grade": "g5",
+   "name": "에코브릭 약산성 블랙 샴푸바, 100g, 2개",
+   "price": 9400,
+   "unit": "개당 4,700원 · 100g당 4,700원",
+   "at": "2027-01-02T00:10:05+00:00",
+   "url": "https://toss.shopping/_m/zEPeUWCf",
+   "sold": false,
+   "tag": "",
+   "image": "thumbs/2026.jpg"
+  },
   {
    "grade": "g5",
    "name": "유한메디카 칼슘 마그네슘 엔 탑 비타민D K 망간, 60정, 6개",
